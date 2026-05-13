@@ -1,0 +1,6 @@
+{
+  "name": "Extrude3D AI",
+  "description": "Convert images into 3D printable extrusions with auto-smoothed edges and STL export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
